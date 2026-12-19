@@ -90,6 +90,14 @@ It fits TypeScript and Vercel deployments particularly well, while also exposing
 
 **Docs:** [AI Gateway](AI_GATEWAY_URL) · [Model fallbacks](MODEL_FALLBACKS_URL)
 
+### ai-panel
+
+**Type:** Self-hosted AI API gateway and token relay.
+
+ai-panel is an MIT-licensed gateway written in Go (Kratos) with a React console. It presents OpenAI- and Anthropic-compatible endpoints, converts between those protocols, and forwards requests through a pool of upstream keys with automatic failover. Operators can set per-key rate limits and bill usage against prepaid balances.
+
+**Docs:** [Documentation](https://docs.ai.dtok.io) · [Repository](https://github.com/ai-dashboad/ai-panel)
+
 ## Minimal CometAPI Connection
 
 The following Python snippet shows the smallest OpenAI-compatible connection. Replace `your-model-id` with a current chat model from the CometAPI model catalog.
